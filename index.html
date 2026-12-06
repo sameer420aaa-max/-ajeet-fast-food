@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ajeet Fast Food – fresh, tasty fast food in Jaitpur, Badarpur, Delhi. Call or email us for orders and enquiries.">
+  <meta name="theme-color" content="#17130f">
+  <title>Ajeet Fast Food | Fresh & Tasty Food in Delhi</title>
+  <style>
+    :root{--ink:#201812;--muted:#75695e;--cream:#fffaf2;--orange:#f47721;--gold:#ffbf59;--dark:#17130f}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--dark);color:white;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #0002}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:900;font-size:1.25rem;letter-spacing:.3px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:24px;font-size:.95rem}nav a:hover{color:var(--gold)}
+    .hero{background:linear-gradient(105deg,#17130f 0%,#302015 58%,#683515 100%);color:white;padding:82px 0 88px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:42px}
+    .eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.03;margin:14px 0 20px;letter-spacing:-2px}
+    h1 span{color:var(--gold)}.hero p{max-width:560px;color:#f3e7dc;font-size:1.08rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:999px;font-weight:800;background:var(--orange);color:white}
+    .btn.secondary{background:transparent;border:1px solid #ffffff80;color:white}
+    .food-art{min-height:300px;border:1px solid #ffffff24;border-radius:28px;background:radial-gradient(circle at 50% 45%,#f9a23c 0 15%,#b94b16 16% 30%,#572717 31% 48%,#24160f 49%);display:grid;place-items:center;box-shadow:0 25px 60px #0005}
+    .food-art div{font-size:clamp(6rem,16vw,11rem);filter:drop-shadow(0 15px 12px #0006)}
+    section{padding:68px 0}.section-head{text-align:center;margin:0 auto 34px;max-width:650px}
+    .section-head h2{font-size:clamp(2rem,4vw,2.8rem);margin:4px 0 8px}.section-head p{color:var(--muted);margin:0}
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .menu-card{background:white;border:1px solid #eee2d4;border-radius:18px;padding:23px;box-shadow:0 8px 25px #3b24100a}
+    .menu-card .emoji{font-size:2rem}.menu-card h3{margin:10px 0 4px}.menu-card p{margin:0;color:var(--muted);font-size:.94rem}
+    .note{margin:22px auto 0;text-align:center;color:var(--muted);font-size:.9rem}
+    .about{background:#f4e9da}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .about h2{font-size:2.5rem;line-height:1.1;margin:8px 0 14px}.about p{color:#5f5146}
+    .highlight{background:var(--dark);color:white;padding:30px;border-radius:22px}.highlight strong{color:var(--gold)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .contact-card{background:white;border:1px solid #eee2d4;border-radius:18px;padding:24px}
+    .contact-card h3{margin:0 0 8px}.contact-card p{margin:5px 0;color:var(--muted);overflow-wrap:anywhere}
+    .contact-card a{color:#bd4f13;font-weight:700}.contact-card a:hover{text-decoration:underline}
+    .cta{background:var(--orange);color:white;text-align:center;padding:45px 20px}.cta h2{font-size:2rem;margin:0 0 8px}.cta p{margin:0 0 20px}
+    .cta .btn{background:var(--dark)}
+    footer{background:var(--dark);color:#d9cfc5;padding:28px 0;font-size:.88rem}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:white}
+    @media(max-width:760px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:58px 0}.food-art{min-height:210px}.menu-grid{grid-template-columns:1fr 1fr}nav{gap:12px;font-size:.82rem}.nav{align-items:flex-start;padding:17px 0;flex-direction:column}}
+    @media(max-width:480px){.menu-grid{grid-template-columns:1fr}nav{flex-wrap:wrap}.hero p{font-size:1rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">AJEET <span>FAST FOOD</span></a>
+    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Fresh • Tasty • Made with care</div>
+        <h1>Good food.<br><span>Good mood.</span></h1>
+        <p>Welcome to Ajeet Fast Food. Visit us in Jaitpur, Badarpur, Delhi, or get in touch for menu and order enquiries.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+919310058598">Call to enquire</a>
+          <a class="btn secondary" href="#menu">Explore menu</a>
+        </div>
+      </div>
+      <div class="food-art" aria-label="Illustration of a delicious burger"><div>🍔</div></div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Something delicious</div>
+        <h2>Explore our menu</h2>
+        <p>Here are sample menu categories. Contact the restaurant to confirm available dishes and prices.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card"><div class="emoji">🍔</div><h3>Burgers</h3><p>Ask us about our available burger options.</p></article>
+        <article class="menu-card"><div class="emoji">🍕</div><h3>Pizza</h3><p>Ask us about available pizza varieties.</p></article>
+        <article class="menu-card"><div class="emoji">🍟</div><h3>Fries & Snacks</h3><p>Quick bites for your snack cravings.</p></article>
+        <article class="menu-card"><div class="emoji">🥪</div><h3>Sandwiches</h3><p>Check today's sandwich options with us.</p></article>
+        <article class="menu-card"><div class="emoji">🌯</div><h3>Rolls & Wraps</h3><p>Ask about available rolls and wraps.</p></article>
+        <article class="menu-card"><div class="emoji">🥤</div><h3>Drinks</h3><p>Ask us which cold drinks are available.</p></article>
+      </div>
+      <p class="note">Menu items above are editable sample categories, not a confirmed menu or price list.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">About us</div>
+        <h2>Welcome to Ajeet Fast Food</h2>
+        <p>A local food business based in Jaitpur, Badarpur, Delhi. We look forward to serving our customers. Contact us directly for current menu details, timings and order availability.</p>
+      </div>
+      <div class="highlight">
+        <p><strong>Business name</strong><br>Ajeet Fast Food</p>
+        <p><strong>Business location</strong><br>Jaitpur, Badarpur, Delhi – 110044</p>
+        <p><strong>Udyam registration</strong><br>UDYAM-DL-08-0144032</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">We’re here to help</div>
+        <h2>Contact & visit us</h2>
+        <p>Call or email us for food enquiries, orders and business information.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>📞 Phone</h3>
+          <p><a href="tel:+919310058598">93100 58598</a></p>
+          <h3 style="margin-top:20px">✉️ Email</h3>
+          <p><a href="mailto:ajeetsharma4285@gmail.com">ajeetsharma4285@gmail.com</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>📍 Address</h3>
+          <p>B-231, Khaddha Colony, Jaitpur, Badarpur, Delhi – 110044, India</p>
+          <p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=B-231%2C%20Khaddha%20Colony%2C%20Jaitpur%2C%20Badarpur%2C%20Delhi%20110044">Find us on Google Maps ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Craving something tasty?</h2>
+    <p>Call Ajeet Fast Food for menu and order enquiries.</p>
+    <a class="btn" href="tel:+919310058598">Call 93100 58598</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>AJEET FAST FOOD</strong><br>Jaitpur, Badarpur, Delhi – 110044</div>
+    <div>© <span id="year"></span> Ajeet Fast Food. All rights reserved.</div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
